@@ -139,7 +139,11 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="ExoFonction.cpp" />
+    <ClCompile Include="fctExo.cpp" />
+    <ClCompile Include="fctExoMain.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="fctExo.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
