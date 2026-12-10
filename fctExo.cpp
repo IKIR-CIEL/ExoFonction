@@ -1,5 +1,6 @@
 #include <iostream>
 #include "fctExo.h"
+#include <cmath>
 using namespace std;
 
 void AfficherMessageAcceuil()
@@ -21,4 +22,9 @@ int CalculerNbCoupsDichoto(int nbMax)
         nbCoups += 1;
     }
     return nbCoups;
+}
+
+int CalculerNbCoupsLog(int nbMax)
+{
+    return (int)ceil(log2(nbMax));
 }
